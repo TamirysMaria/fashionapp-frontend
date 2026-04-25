@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ff6b9d">
+
+  <title>Fashion App</title>
+
+  <!-- PWA -->
+  <link rel="manifest" href="./manifest.json">
+
+  <!-- Favicon -->
+  <link rel="icon" href="./images/fashion_192x192.png">
+  <link rel="icon" href="./images/fashion_512x512.png">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+  <div class="container">
+
+    <header>
+      <h1>Fashion App</h1>
+      <p>Gerenciador de Catálogo de Moda</p>
+    </header>
+
+    <main>
+
+      <section class="form-section">
+        <h2 id="form-title">Novo Produto</h2>
+
+        <form id="product-form">
+          <input type="hidden" id="product-id">
+
+          <div class="form-group">
+            <label for="title">Nome do Produto:</label>
+            <input type="text" id="title" required>
+          </div>
+
+          <div class="form-group">
+            <label for="category">Categoria:</label>
+            <select id="category" required>
+              <option value="">Selecione</option>
+              <option value="Camisetas">Camisetas</option>
+              <option value="Vestidos">Vestidos</option>
+              <option value="Jaquetas">Jaquetas</option>
+              <option value="Calças">Calças</option>
+              <option value="Sapatos">Sapatos</option>
+              <option value="Acessórios">Acessórios</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="size">Tamanho:</label>
+            <select id="size" required>
+              <option value="">Selecione a categoria primeiro</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="price">Preço (R$):</label>
+            <input type="number" id="price" step="0.01" required>
+          </div>
+
+          <div class="form-group">
+            <label for="description">Descrição:</label>
+            <textarea id="description" required></textarea>
+          </div>
+
+          <!-- 🔥 NOVO CAMPO -->
+          <div class="form-group">
+            <label for="happenedAt">Data:</label>
+            <input type="datetime-local" id="happenedAt" required>
+          </div>
+
+          <div class="form-buttons">
+            <button type="submit" class="btn btn-primary">Salvar</button>
+            <button type="button" id="cancel-edit" class="btn btn-secondary hidden">Cancelar</button>
+          </div>
+        </form>
+
+        <div id="message" class="message"></div>
+      </section>
+
+      <section class="products-section">
+        <h2>Catálogo</h2>
+        <button id="reload-btn" class="btn">🔄 Atualizar</button>
+        <div id="products-list" class="products-list"></div>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,157 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  padding: 20px;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+header {
+  text-align: center;
+  color: #ff6b9d;
+  margin-bottom: 20px;
+}
+
+h1 {
+  margin-bottom: 5px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+textarea {
+  resize: none;
+  height: 80px;
+}
+
+.btn {
+  padding: 10px 20px;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  margin-right: 10px;
+}
+
+.btn-primary {
+  background: #ff6b9d;
+  color: white;
+}
+
+.btn-secondary {
+  background: #ccc;
+}
+
+.products-section {
+  margin-top: 30px;
+}
+
+.product-item {
+  border-bottom: 1px solid #eee;
+  padding: 15px 0;
+}
+
+.product-item h3 {
+  margin: 0;
+}
+
+.product-item button {
+  margin-top: 10px;
+}
+
+.hidden {
+  display: none;
+}
+
+.message {
+  color: green;
+  margin-top: 10px;
+}
+
+/* 💻 PC GRANDE */
+@media (min-width: 1200px) {
+    .container {
+        max-width: 1200px;
+        margin: auto;
+    }
+
+    .card {
+        padding: 35px;
+    }
+}
+
+/* 💻 NOTEBOOK */
+@media (max-width: 1199px) {
+    .container {
+        flex-direction: row;
+    }
+}
+
+/* 📱 TABLET */
+@media (max-width: 900px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    .header img {
+        width: 120px;
+    }
+}
+
+/* 📱 CELULAR */
+@media (max-width: 600px) {
+    .container {
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    .card {
+        padding: 15px;
+    }
+
+    .header h1 {
+        font-size: 20px;
+    }
+
+    .header p {
+        font-size: 12px;
+    }
+
+    input, button {
+        font-size: 14px;
+    }
+
+    button {
+        width: 100%;
+        margin-top: 5px;
+    }
+
+    .btn-buscar,
+    .btn-mostrar {
+        width: 100%;
+    }
+}
